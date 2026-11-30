@@ -1,0 +1,414 @@
+{
+  "experiment": "exp4_welfare_bounds",
+  "num_seeds": 10,
+  "spearman_corr_loss_vs_bound_inf": 0.806060606060606,
+  "spearman_corr_loss_vs_bound_seg": 0.5272727272727272,
+  "scenarios": [
+    {
+      "perturbation_pct": -30.0,
+      "y0_nonempty": true,
+      "m_J_inf": 0.09375,
+      "m_J_seg_rob_mean": 0.11574836745858193,
+      "loss_erm_mean": 7.15167236328125,
+      "loss_erm_std": 0.3092472906179014,
+      "loss_erm_median": 7.012603759765625,
+      "loss_erm_iqr": 0.369140625,
+      "bound_erm_inf_mean": 232.42439473470054,
+      "bound_erm_seg_mean": 268.0791383404877,
+      "loss_rob_mean": 0.123828125,
+      "loss_rob_std": 0.19837201720100298,
+      "loss_rob_median": 0.0621337890625,
+      "loss_rob_iqr": 0.0630340576171875,
+      "loss_rob_max": 0.6982421875,
+      "bound_rob_inf_mean": 26.873788047432903,
+      "bound_rob_inf_std": 5.915514323447205,
+      "bound_rob_seg_mean": 26.566215121081235,
+      "bound_rob_mahalanobis_mean": 26.098036969304086,
+      "bound_erm_mahalanobis_mean": 97.68162651062012,
+      "bound_ablate_inf_mean": 1.6905153423547745,
+      "bound_ablate_inf_std": 1.2492257724336264,
+      "all_seeds_enveloped": true,
+      "ablate_pierced_count": 1,
+      "paired_ttest_erm_vs_rob": {
+        "mean_diff": 7.02784423828125,
+        "t_stat": 52.46480214729135,
+        "p_approx": 0.0,
+        "wilcoxon_w": 0.0,
+        "wilcoxon_p_exact": 0.001953125
+      },
+      "lambda_sweep": {
+        "0.0": {
+          "bound_mean": 1.6905153423547745,
+          "pierced_count": 1
+        },
+        "0.5": {
+          "bound_mean": 13.13745748102665,
+          "pierced_count": 0
+        },
+        "0.9": {
+          "bound_mean": 22.295011191964146,
+          "pierced_count": 0
+        },
+        "1.0": {
+          "bound_mean": 24.584399619698523,
+          "pierced_count": 0
+        },
+        "1.1": {
+          "bound_mean": 26.873788047432903,
+          "pierced_count": 0
+        }
+      }
+    },
+    {
+      "perturbation_pct": 0.0,
+      "y0_nonempty": true,
+      "m_J_inf": 0.09375,
+      "m_J_seg_rob_mean": 0.5366586148738861,
+      "loss_erm_mean": 40.6792724609375,
+      "loss_erm_std": 0.4701774739184384,
+      "loss_erm_median": 40.6080322265625,
+      "loss_erm_iqr": 0.68365478515625,
+      "bound_erm_inf_mean": 1345.5902160644532,
+      "bound_erm_seg_mean": 353.58498880918415,
+      "loss_rob_mean": 0.56142578125,
+      "loss_rob_std": 0.36501245457812337,
+      "loss_rob_median": 0.47430419921875,
+      "loss_rob_iqr": 0.36248779296875,
+      "loss_rob_max": 1.45166015625,
+      "bound_rob_inf_mean": 40.2663071791331,
+      "bound_rob_inf_std": 1.5838686060604097,
+      "bound_rob_seg_mean": 38.184669385811056,
+      "bound_rob_mahalanobis_mean": 38.12989346086979,
+      "bound_erm_mahalanobis_mean": 142.05685577392578,
+      "bound_ablate_inf_mean": 2.5276597181955975,
+      "bound_ablate_inf_std": 2.058615593441359,
+      "all_seeds_enveloped": true,
+      "ablate_pierced_count": 0,
+      "paired_ttest_erm_vs_rob": {
+        "mean_diff": 40.1178466796875,
+        "t_stat": 211.29135169405106,
+        "p_approx": 0.0,
+        "wilcoxon_w": 0.0,
+        "wilcoxon_p_exact": 0.001953125
+      },
+      "lambda_sweep": {
+        "0.0": {
+          "bound_mean": 2.5276597181955975,
+          "pierced_count": 0
+        },
+        "0.5": {
+          "bound_mean": 19.681590382258097,
+          "pierced_count": 0
+        },
+        "0.9": {
+          "bound_mean": 33.40473491350809,
+          "pierced_count": 0
+        },
+        "1.0": {
+          "bound_mean": 36.8355210463206,
+          "pierced_count": 0
+        },
+        "1.1": {
+          "bound_mean": 40.2663071791331,
+          "pierced_count": 0
+        }
+      }
+    },
+    {
+      "perturbation_pct": 20.0,
+      "y0_nonempty": true,
+      "m_J_inf": 0.09375,
+      "m_J_seg_rob_mean": 0.9636530756950379,
+      "loss_erm_mean": 42.451416015625,
+      "loss_erm_std": 0.4911165969685123,
+      "loss_erm_median": 42.488037109375,
+      "loss_erm_iqr": 0.626953125,
+      "bound_erm_inf_mean": 3709.4990934244793,
+      "bound_erm_seg_mean": 441.40038776726544,
+      "loss_rob_mean": 14.07109375,
+      "loss_rob_std": 10.193003033974838,
+      "loss_rob_median": 12.28564453125,
+      "loss_rob_iqr": 16.5205078125,
+      "loss_rob_max": 30.81689453125,
+      "bound_rob_inf_mean": 498.00577425330886,
+      "bound_rob_inf_std": 223.0827272596286,
+      "bound_rob_seg_mean": 491.30858013010857,
+      "bound_rob_mahalanobis_mean": 491.25006287850454,
+      "bound_erm_mahalanobis_mean": 246.14045745849612,
+      "bound_ablate_inf_mean": 7.422505210340023,
+      "bound_ablate_inf_std": 4.556791905050098,
+      "all_seeds_enveloped": true,
+      "ablate_pierced_count": 6,
+      "paired_ttest_erm_vs_rob": {
+        "mean_diff": 28.380322265625,
+        "t_stat": 8.354275383685373,
+        "p_approx": 6.583559439251601e-17,
+        "wilcoxon_w": 0.0,
+        "wilcoxon_p_exact": 0.001953125
+      },
+      "lambda_sweep": {
+        "0.0": {
+          "bound_mean": 7.422505210340023,
+          "pierced_count": 6
+        },
+        "0.5": {
+          "bound_mean": 230.41490022987128,
+          "pierced_count": 0
+        },
+        "0.9": {
+          "bound_mean": 408.8088162454963,
+          "pierced_count": 0
+        },
+        "1.0": {
+          "bound_mean": 453.4072952494025,
+          "pierced_count": 0
+        },
+        "1.1": {
+          "bound_mean": 498.00577425330886,
+          "pierced_count": 0
+        }
+      }
+    },
+    {
+      "perturbation_pct": 40.0,
+      "y0_nonempty": true,
+      "m_J_inf": 0.09375,
+      "m_J_seg_rob_mean": 1.6471338629722596,
+      "loss_erm_mean": 35.6338134765625,
+      "loss_erm_std": 0.5222686065611547,
+      "loss_erm_median": 35.76025390625,
+      "loss_erm_iqr": 0.548095703125,
+      "bound_erm_inf_mean": 10363.385576171877,
+      "bound_erm_seg_mean": 704.3072004430409,
+      "loss_rob_mean": 39.9348388671875,
+      "loss_rob_std": 46.105109343995586,
+      "loss_rob_median": 17.461181640625,
+      "loss_rob_iqr": 4.65740966796875,
+      "loss_rob_max": 141.451171875,
+      "bound_rob_inf_mean": 1315.8446373478573,
+      "bound_rob_inf_std": 659.1141325606321,
+      "bound_rob_seg_mean": 1306.8880988264114,
+      "bound_rob_mahalanobis_mean": 1306.8708320243659,
+      "bound_erm_mahalanobis_mean": 490.61595947265624,
+      "bound_ablate_inf_mean": 9.476043597857158,
+      "bound_ablate_inf_std": 9.09586893879135,
+      "all_seeds_enveloped": true,
+      "ablate_pierced_count": 8,
+      "paired_ttest_erm_vs_rob": {
+        "mean_diff": -4.301025390625,
+        "t_stat": -0.27958024548555754,
+        "p_approx": 0.7797995647504289,
+        "wilcoxon_w": 19.0,
+        "wilcoxon_p_exact": 0.431640625
+      },
+      "lambda_sweep": {
+        "0.0": {
+          "bound_mean": 9.476043597857158,
+          "pierced_count": 8
+        },
+        "0.5": {
+          "bound_mean": 603.2799498478572,
+          "pierced_count": 0
+        },
+        "0.9": {
+          "bound_mean": 1078.323074847857,
+          "pierced_count": 0
+        },
+        "1.0": {
+          "bound_mean": 1197.083856097857,
+          "pierced_count": 0
+        },
+        "1.1": {
+          "bound_mean": 1315.8446373478573,
+          "pierced_count": 0
+        }
+      }
+    },
+    {
+      "perturbation_pct": 50.0,
+      "y0_nonempty": true,
+      "m_J_inf": 0.09375,
+      "m_J_seg_rob_mean": 2.1598188877105713,
+      "loss_erm_mean": 31.479541015625,
+      "loss_erm_std": 0.5202038740344551,
+      "loss_erm_median": 31.5419921875,
+      "loss_erm_iqr": 0.5428466796875,
+      "bound_erm_inf_mean": 17093.865621744793,
+      "bound_erm_seg_mean": 904.5618568004475,
+      "loss_rob_mean": 17.94384765625,
+      "loss_rob_std": 5.0470710409254025,
+      "loss_rob_median": 19.1239013671875,
+      "loss_rob_iqr": 6.3656005859375,
+      "loss_rob_max": 24.370361328125,
+      "bound_rob_inf_mean": 1289.565640728275,
+      "bound_rob_inf_std": 199.53423612159713,
+      "bound_rob_seg_mean": 1277.6815758798016,
+      "bound_rob_mahalanobis_mean": 1277.656229884401,
+      "bound_erm_mahalanobis_mean": 667.9579333496092,
+      "bound_ablate_inf_mean": 12.42331650952498,
+      "bound_ablate_inf_std": 17.02525030176466,
+      "all_seeds_enveloped": true,
+      "ablate_pierced_count": 8,
+      "paired_ttest_erm_vs_rob": {
+        "mean_diff": 13.535693359375,
+        "t_stat": 8.174012683034832,
+        "p_approx": 2.982984408936856e-16,
+        "wilcoxon_w": 0.0,
+        "wilcoxon_p_exact": 0.001953125
+      },
+      "lambda_sweep": {
+        "0.0": {
+          "bound_mean": 12.42331650952498,
+          "pierced_count": 8
+        },
+        "0.5": {
+          "bound_mean": 592.942554790775,
+          "pierced_count": 0
+        },
+        "0.9": {
+          "bound_mean": 1057.357945415775,
+          "pierced_count": 0
+        },
+        "1.0": {
+          "bound_mean": 1173.4617930720249,
+          "pierced_count": 0
+        },
+        "1.1": {
+          "bound_mean": 1289.565640728275,
+          "pierced_count": 0
+        }
+      }
+    }
+  ],
+  "extra_sweeps": {
+    "fmin_sensitivity": [
+      {
+        "f_min_ratio": 0.1,
+        "m_J_inf": 0.000750000006519258,
+        "delta_max_inf": 123.17398713559531
+      },
+      {
+        "f_min_ratio": 0.2,
+        "m_J_inf": 0.006000000052154064,
+        "delta_max_inf": 49.704609720074416
+      },
+      {
+        "f_min_ratio": 0.3,
+        "m_J_inf": 0.020250000059604645,
+        "delta_max_inf": 42.31879930993711
+      },
+      {
+        "f_min_ratio": 0.5,
+        "m_J_inf": 0.09375,
+        "delta_max_inf": 39.880704402923584
+      }
+    ],
+    "msa_horizon_sweep": [
+      {
+        "msa_steps": 5,
+        "actual_loss": 0.28173828125,
+        "zeta": 34.04443359375,
+        "delta_max_inf": 38.115934705734254
+      },
+      {
+        "msa_steps": 10,
+        "actual_loss": 0.300537109375,
+        "zeta": 35.549072265625,
+        "delta_max_inf": 39.77542088826498
+      },
+      {
+        "msa_steps": 20,
+        "actual_loss": 0.3001708984375,
+        "zeta": 35.5283203125,
+        "delta_max_inf": 39.752530002594
+      },
+      {
+        "msa_steps": 40,
+        "actual_loss": 0.3001708984375,
+        "zeta": 35.5283203125,
+        "delta_max_inf": 39.752530002594
+      }
+    ],
+    "cascaded_master_theorem": [
+      {
+        "mu_E_target": -0.2,
+        "mu_F_measured": 0.17271821618080138,
+        "zeta_k15": 37.44580078125,
+        "delta_max_inf": 45.60007362365723,
+        "delta_max_mahalanobis": 41.670793074369435,
+        "actual_loss_k15": 0.084716796875
+      },
+      {
+        "mu_E_target": 0.0,
+        "mu_F_measured": 0.1734140408039093,
+        "zeta_k15": 37.298095703125,
+        "delta_max_inf": 45.55720596313477,
+        "delta_max_mahalanobis": 41.53144829273224,
+        "actual_loss_k15": 0.093994140625
+      },
+      {
+        "mu_E_target": 0.1,
+        "mu_F_measured": 0.17637145936489104,
+        "zeta_k15": 36.6474609375,
+        "delta_max_inf": 45.73560155232748,
+        "delta_max_mahalanobis": 40.96765761375428,
+        "actual_loss_k15": 0.138671875
+      },
+      {
+        "mu_E_target": 0.2,
+        "mu_F_measured": 0.18105476021766662,
+        "zeta_k15": 35.861572265625,
+        "delta_max_inf": 46.52049929300944,
+        "delta_max_mahalanobis": 40.37353971004487,
+        "actual_loss_k15": 0.203857421875
+      },
+      {
+        "mu_E_target": 0.5,
+        "mu_F_measured": 0.18309204697608947,
+        "zeta_k15": 35.51708984375,
+        "delta_max_inf": 47.1173688252767,
+        "delta_max_mahalanobis": 40.152936983108525,
+        "actual_loss_k15": 0.2379150390625
+      }
+    ],
+    "adversarial_lambda_sweep": {
+      "actual_loss": 81.693115234375,
+      "ml_inf": 6.82666015625,
+      "zeta": 915.6895751953125,
+      "sweep": {
+        "0.0": {
+          "bound": 6.82666015625,
+          "pierced": true
+        },
+        "0.5": {
+          "bound": 464.67144775390625,
+          "pierced": false
+        },
+        "0.9": {
+          "bound": 830.9472778320313,
+          "pierced": false
+        },
+        "1.0": {
+          "bound": 922.5162353515625,
+          "pierced": false
+        },
+        "1.1": {
+          "bound": 1014.0851928710938,
+          "pierced": false
+        }
+      }
+    }
+  },
+  "sioux_falls_validation": {
+    "num_links": 76,
+    "num_paths": 180,
+    "f_min_ratio_used": 0.1,
+    "m_J_sioux_falls_01C": 2.56372260309945e-07,
+    "actual_welfare_loss": 0.0,
+    "delta_max_bound_01C": 20893377.853448506,
+    "ml_error_term_01C": 20893377.853448506,
+    "zeta_residual_term": 0.0,
+    "m_J_dimensionless": 0.006000000052154064,
+    "delta_max_dimensionless": 3.435816105438268e-05
+  }
+}

@@ -1,0 +1,81 @@
+# ============================================================================
+# Closed-Loop Mathematical Framework for AI-Driven Transportation Systems
+# Hyperparameter Configuration: Sioux Falls Benchmark Network
+# ============================================================================
+# This configuration file guarantees strict reproducibility for all experiments 
+# related to the Sioux Falls network (Exp 1, Exp 2, Exp 3, Exp 4).
+# It enforces all theoretical prerequisites (e.g., \lambda >= 1) prior to run.
+
+# ----------------------------------------------------------------------------
+# 1. Global Execution & Network Topology Metadata
+# ----------------------------------------------------------------------------
+execution:
+  seed: 42                      # 主随机种子
+  seeds: [42, 43, 44, 45, 46]   # 多种子统计评估列表 (5 independent runs for Mean ± Std)
+  device: "cuda"                # 优先使用 GPU 加速 Matrix-Free 运算 (无 CUDA 时自动回退 CPU)
+  batch_size: 32                # 经验分布 \mathbb{P}_{\mathcal{Y}} 的采样批量
+  training_epochs: 100          # AI 策略训练周期
+
+network:
+  name: "SiouxFalls"
+  num_nodes: 24
+  num_links: 76                 # |E| 路段空间维度
+  num_od_pairs: 528             # |K| OD对数量
+  k_paths: 3                    # 每个 OD 对提取的 K-最短简单路径数
+  data_dir: "data/TNTP_Networks/SiouxFalls/"
+
+# ----------------------------------------------------------------------------
+# 2. Physical Traffic Environment (Base Setup)
+# ----------------------------------------------------------------------------
+physics:
+  bpr_alpha: 0.15               # BPR 函数参数 \alpha
+  bpr_beta: 4.0                 # BPR 函数参数 \beta (确保二阶导数存在的非线性常数)
+  entropy_tau: 1.0              # 熵正则化温度参数 \tau (Eq. 1: 确保切锥退化为仿射子空间)
+  eps_numerical: 1.0e-8         # 底层浮点数容差，避免 \log(0) 和除 0 异常
+
+# ----------------------------------------------------------------------------
+# 3. Module 1: Sobolev-Spectral Co-Optimization (Section 4)
+# ----------------------------------------------------------------------------
+module1_spectral_monotonicity:
+  mu_E_lower_bound: 0.20        # \underline{\mu}_{\mathcal{E}}: 理论强单调性下界 (确保不发生分岔)
+  softplus_sharpness: 10.0      # c: Softplus 障碍函数的平滑/锐度系数
+  gamma_1: 1.0                  # \gamma_1: 谱惩罚项权重 (确保闭环结构稳定性)
+  gamma_2: 0.5                  # \gamma_2: Sobolev 雅可比一阶导数对齐权重 (匹配边际经济激励)
+  hutchinson_samples: 3         # Rademacher 向量采样数 (M)，实现 O(|E|) 的无矩阵范数估计
+
+# ----------------------------------------------------------------------------
+# 4. Module 2: Dual-Timescale & Delay-Robustness (Section 5)
+# ----------------------------------------------------------------------------
+module2_dual_timescale:
+  eps_separation: 0.1           # \epsilon: 奇异摄动时间尺度分离度 (\eta_slow / \eta_fast \ll 1)
+  eta_slow: 0.05                # \eta_{slow}: 慢子系统(人类行为 MSA 适应)的标称学习率
+  eta_fast: 0.50                # \eta_{fast}: 快子系统(AI Adam 优化)的学习率
+  delay_h: 3.0                  # h: 闭环信息延迟时长 (用于测试 Hopf 分岔的触发边界)
+  lk_safety_margin: 0.95        # 缩放因子，确保步长严格满足 LK 泛函理论边界 \eta < \eta_{max}
+  cg_max_iter: 30               # Krylov (BiCGSTAB/CGLS) 求解双重伴随方程的最大迭代次数
+  cg_tol: 1.0e-6                # 无矩阵伴随求解器的收敛容差
+
+# ----------------------------------------------------------------------------
+# 5. Module 3: Spectral Mean-Field Game (Section 6)
+# ----------------------------------------------------------------------------
+module3_augmented_mfg:
+  num_platforms: 3              # N: 独立竞争的 AI 导航平台数量
+  alpha_filter: 0.5             # \alpha: 信念滤波器的时间常数 (捕捉信息滞后)
+  penalty_c: 0.5                # c: V_crit V_crit^T 子空间投影惩罚系数 (打破慢收敛/停滞)
+  irlm_num_eigenvals: 5         # m: 隐式重启 Lanczos 算法 (IRLM) 提取的最弱特征值数量
+  irlm_tol: 1.0e-4              # IRLM 算法的代数特征值收敛容差
+
+# ----------------------------------------------------------------------------
+# 6. Module 4: Minimax Robust Mechanism Design (Section 7)
+# ----------------------------------------------------------------------------
+module4_minimax_welfare:
+  # [THEORETICAL RED LINE] Theorem 1 成立的绝对物理前提条件
+  # 如果 \lambda < 1.0，理论边界将被刺穿。在代码实例化时会进行强制 assert 检测。
+  lambda_penalty: 1.1           # \lambda: 极小极大优化中平衡 ML Error 与 Variational Gap 的乘子
+
+# ----------------------------------------------------------------------------
+# 7. Experiment 5: Scalability Benchmark Configuration
+# ----------------------------------------------------------------------------
+exp5_scalability:
+  scales: [100, 500, 2000, 10000, 30000]
+  num_trials: 3

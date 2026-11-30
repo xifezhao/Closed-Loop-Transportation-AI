@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark suite, please cite the accompanying manuscript and software artifact."
+title: "Closed-Loop Mathematical Foundations for AI-Driven Traffic Pricing: Software Artifact"
+version: "1.1.0"
+date-released: "2026-11-30"
+license: "MIT"
+repository-code: "https://github.com/xifezhao/Closed-Loop-Transportation-AI"
+authors:
+  - name: "Anonymous Authors"
+    affiliation: "Double-Blind Review Submission"
+keywords:
+  - "transportation networks"
+  - "closed-loop learning dynamics"
+  - "certified monotonicity"
+  - "lyapunov-krasovskii delay stability"
+  - "multi-platform impossibility"
+  - "minimax welfare bounds"
+preferred-citation:
+  type: article
+  title: "Closed-Loop Mathematical Foundations for AI-Driven Traffic Pricing: Certified Monotonicity Radii, Delay-Coupled Stability, and Multi-Platform Impossibility Results"
+  authors:
+    - name: "Anonymous Authors"
+  journal: "Transportation Research Part B: Methodological"
+  year: 2026

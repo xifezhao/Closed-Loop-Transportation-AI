@@ -1,0 +1,158 @@
+{
+  "experiment": "exp5_scalability",
+  "lanczos_iters": 10,
+  "jvp_vjp_calls": 20,
+  "lanczos_accuracy": [
+    {
+      "krylov_iters": 5,
+      "exact_lambda_min": 6.411399681383045e-06,
+      "lanczos_lambda_min": 1.1446357348177116e-05,
+      "abs_error": 5.034957666794071e-06
+    },
+    {
+      "krylov_iters": 10,
+      "exact_lambda_min": 6.411399681383045e-06,
+      "lanczos_lambda_min": 7.275353709701449e-06,
+      "abs_error": 8.639540283184033e-07
+    },
+    {
+      "krylov_iters": 20,
+      "exact_lambda_min": 6.411399681383045e-06,
+      "lanczos_lambda_min": 6.423972990887705e-06,
+      "abs_error": 1.2573309504659846e-08
+    },
+    {
+      "krylov_iters": 40,
+      "exact_lambda_min": 6.411399681383045e-06,
+      "lanczos_lambda_min": 6.411403774109203e-06,
+      "abs_error": 4.092726157978177e-12
+    }
+  ],
+  "empirical_slopes": {
+    "cpu_mf_time_slope_500_to_30000": 0.5032532927985774,
+    "cpu_exp_time_slope_100_to_2000": 1.2630657707642945,
+    "gpu_mf_mem_slope_500_to_100000": 0.9970973821992053
+  },
+  "real_tntp_benchmarks": [
+    {
+      "network": "SiouxFalls",
+      "num_edges": 76,
+      "num_paths": 180,
+      "explicit_time_s": 0.04132509231567383,
+      "explicit_mem_mb": 0.60791015625,
+      "explicit_status": "SUCCESS",
+      "matrix_free_time_s": 0.03020167350769043,
+      "matrix_free_mem_mb": 0.5859375,
+      "matrix_free_status": "SUCCESS",
+      "e2e_erm_step_ms": 15.177482500001815,
+      "e2e_mod1_step_ms": 57.014407200000505
+    },
+    {
+      "network": "ChicagoSketch",
+      "num_edges": 2950,
+      "num_paths": 160,
+      "explicit_time_s": 1.831993818283081,
+      "explicit_mem_mb": 236.35693359375,
+      "explicit_status": "SUCCESS",
+      "matrix_free_time_s": 0.027574539184570312,
+      "matrix_free_mem_mb": 3.93017578125,
+      "matrix_free_status": "SUCCESS",
+      "e2e_erm_step_ms": 1.8273220000025958,
+      "e2e_mod1_step_ms": 63.70478430000048
+    }
+  ],
+  "scaling_benchmarks": [
+    {
+      "num_edges": 100,
+      "exp_time_mean": 0.058139801025390625,
+      "exp_time_std": 0.0008219136710857071,
+      "exp_mem_mb": 0.775390625,
+      "exp_status": "SUCCESS",
+      "mf_time_mean": 0.031670173009236656,
+      "mf_time_std": 0.003187559299976149,
+      "mf_mem_mb": 0.5869140625,
+      "mf_status": "SUCCESS"
+    },
+    {
+      "num_edges": 500,
+      "exp_time_mean": 0.25696253776550293,
+      "exp_time_std": 0.005345125222931667,
+      "exp_mem_mb": 7.44140625,
+      "exp_status": "SUCCESS",
+      "mf_time_mean": 0.029553572336832683,
+      "mf_time_std": 0.0008347495441709116,
+      "mf_mem_mb": 0.67333984375,
+      "mf_status": "SUCCESS"
+    },
+    {
+      "num_edges": 2000,
+      "exp_time_mean": 1.1084097226460774,
+      "exp_time_std": 0.0340127491006623,
+      "exp_mem_mb": 110.138671875,
+      "exp_status": "SUCCESS",
+      "mf_time_mean": 0.029077927271525066,
+      "mf_time_std": 0.00015577819840939086,
+      "mf_mem_mb": 2.66259765625,
+      "mf_status": "SUCCESS"
+    },
+    {
+      "num_edges": 10000,
+      "exp_time_mean": -1.0,
+      "exp_time_std": 0.0,
+      "exp_mem_mb": -1.0,
+      "exp_status": "Pruned (>5k)",
+      "mf_time_mean": 0.028837124506632488,
+      "mf_time_std": 0.00021603383893851203,
+      "mf_mem_mb": 13.3466796875,
+      "mf_status": "SUCCESS"
+    },
+    {
+      "num_edges": 30000,
+      "exp_time_mean": -1.0,
+      "exp_time_std": 0.0,
+      "exp_mem_mb": -1.0,
+      "exp_status": "Pruned (>5k)",
+      "mf_time_mean": 0.029399553934733074,
+      "mf_time_std": 0.00015201926243796425,
+      "mf_mem_mb": 39.8173828125,
+      "mf_status": "SUCCESS"
+    }
+  ],
+  "cpu_scaling_benchmarks": [
+    {
+      "num_edges": 100,
+      "exp_time_s": 0.04035353660583496,
+      "exp_mem_mb": 0.12517356872558594,
+      "mf_time_s": 0.0185091495513916,
+      "mf_mem_mb": 0.013125419616699219
+    },
+    {
+      "num_edges": 500,
+      "exp_time_s": 0.220628023147583,
+      "exp_mem_mb": 2.9021663665771484,
+      "mf_time_s": 0.020194053649902344,
+      "mf_mem_mb": 0.03451824188232422
+    },
+    {
+      "num_edges": 2000,
+      "exp_time_s": 1.8053240776062012,
+      "exp_mem_mb": 45.93192100524902,
+      "mf_time_s": 0.026128053665161133,
+      "mf_mem_mb": 0.11457061767578125
+    },
+    {
+      "num_edges": 10000,
+      "exp_time_s": -1.0,
+      "exp_mem_mb": -1.0,
+      "mf_time_s": 0.05955195426940918,
+      "mf_mem_mb": 0.5418167114257812
+    },
+    {
+      "num_edges": 30000,
+      "exp_time_s": -1.0,
+      "exp_mem_mb": -1.0,
+      "mf_time_s": 0.16267633438110352,
+      "mf_mem_mb": 1.6099319458007812
+    }
+  ]
+}

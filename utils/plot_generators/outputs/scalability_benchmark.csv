@@ -1,0 +1,6 @@
+scale_edges,exp_time_mean,exp_time_std,exp_mem_mb,exp_status,mf_time_mean,mf_time_std,mf_mem_mb,mf_status
+100,0.0514,0.0002,0.77,SUCCESS,0.0281,0.0022,0.59,SUCCESS
+500,0.2549,0.0028,7.44,SUCCESS,0.0272,0.0002,0.67,SUCCESS
+2000,1.0968,0.0449,110.14,SUCCESS,0.0262,0.0009,2.66,SUCCESS
+10000,-1.0000,0.0000,-1.00,Pruned (>5k),0.0264,0.0008,13.35,SUCCESS
+30000,-1.0000,0.0000,-1.00,Pruned (>5k),0.0273,0.0002,39.82,SUCCESS

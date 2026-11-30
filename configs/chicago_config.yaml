@@ -1,0 +1,72 @@
+# ============================================================================
+# Closed-Loop Mathematical Framework for AI-Driven Transportation Systems
+# Hyperparameter Configuration: Chicago Sketch Benchmark Network
+# ============================================================================
+# This configuration file is designed for MACROSCOPIC network validation 
+# (specifically Exp 5 and Appendix B). It aggressively utilizes Matrix-Free 
+# operations (jvp/vjp) to avert the O(|P|^3) and O(|E|^3) memory explosions.
+
+# ----------------------------------------------------------------------------
+# 1. Global Execution & Network Topology Metadata
+# ----------------------------------------------------------------------------
+execution:
+  seed: 1024                    # 固定主随机种子
+  seeds: [1024, 1025, 1026, 1027, 1028] # 多种子统计评估列表
+  device: "cuda"                # 优先使用 GPU (无 CUDA 时自动回退 CPU)
+  batch_size: 8                 
+  training_epochs: 50           # 大规模网络单轮 epoch 耗时较长，适当缩减周期
+
+network:
+  name: "ChicagoSketch"
+  num_nodes: 933
+  num_links: 2950               # |E|: 维度膨胀了近 40 倍 (相对于 Sioux Falls)
+  num_od_pairs: 512             # |K|: 活跃走廊 OD 对集合
+  k_paths: 2                    # 每个 OD 对提取的 K-最短路径数
+  data_dir: "data/TNTP_Networks/ChicagoSketch/"
+
+# ----------------------------------------------------------------------------
+# 2. Physical Traffic Environment
+# ----------------------------------------------------------------------------
+physics:
+  bpr_alpha: 0.15               # 遵循标准交通工程假设
+  bpr_beta: 4.0                 
+  entropy_tau: 0.50             # 熵正则化温度参数 \tau
+  eps_numerical: 1.0e-7         # 针对高维 Float32 累加误差，稍微放宽数值下溢容差
+
+# ----------------------------------------------------------------------------
+# 3. Module 1: Sobolev-Spectral Co-Optimization (Section 4)
+# ----------------------------------------------------------------------------
+module1_spectral_monotonicity:
+  mu_E_lower_bound: 0.10        # \underline{\mu}_{\mathcal{E}}: 大规模网络强单调性下界
+  softplus_sharpness: 5.0       # c: 降低平滑陡峭度，防止深层反向传播中发生梯度爆炸
+  gamma_1: 1.0                  # \gamma_1
+  gamma_2: 0.2                  # \gamma_2
+  hutchinson_samples: 2         
+
+# ----------------------------------------------------------------------------
+# 4. Module 2: Dual-Timescale & Delay-Robustness (Section 5)
+# ----------------------------------------------------------------------------
+module2_dual_timescale:
+  eps_separation: 0.1           # \epsilon
+  eta_slow: 0.01                # \eta_{slow}
+  eta_fast: 0.10                # \eta_{fast}
+  delay_h: 2.0                  # h
+  lk_safety_margin: 0.90        # 李雅普诺夫安全折扣
+  cg_max_iter: 50               
+  cg_tol: 1.0e-5                
+
+# ----------------------------------------------------------------------------
+# 5. Module 3: Spectral Mean-Field Game (Section 6)
+# ----------------------------------------------------------------------------
+module3_augmented_mfg:
+  num_platforms: 5              # N: 模拟 5 平台竞争
+  alpha_filter: 0.3             # \alpha: 信念滤波器时间常数
+  penalty_c: 1.0                # c: 关键子空间投影惩罚
+  irlm_num_eigenvals: 5         # m: 提取最小的 m 个特征值
+  irlm_tol: 1.0e-3              
+
+# ----------------------------------------------------------------------------
+# 6. Module 4: Minimax Robust Mechanism Design (Section 7)
+# ----------------------------------------------------------------------------
+module4_minimax_welfare:
+  lambda_penalty: 1.1           

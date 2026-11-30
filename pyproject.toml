@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "closed-loop-transportation-ai"
+version = "1.0.0"
+description = "Closed-Loop Mathematical Foundations for AI-Driven Traffic Pricing: Certified Monotonicity Radii, Delay-Coupled Stability, and Multi-Platform Impossibility Results"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = [
+    "torch>=2.0.0,<3.0.0",
+    "numpy>=1.24.0,<3.0.0",
+    "scipy>=1.10.0,<2.0.0",
+    "networkx>=3.0,<4.0",
+    "pandas>=2.0.0,<4.0.0",
+    "matplotlib>=3.7.0,<4.0.0",
+]
+
+[project.optional-dependencies]
+yaml = ["PyYAML>=6.0,<7.0"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+cl-trans-ai = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
+
+[tool.setuptools.packages.find]
+include = ["core*", "data*", "modules*", "experiments*", "utils*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

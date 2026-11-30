@@ -1,0 +1,141 @@
+{
+  "experiment": "exp2_delay_robustness",
+  "phase1_delays": [
+    {
+      "h": 0,
+      "L_norm": 2.0615527629852295,
+      "kappa_h": 0.0,
+      "eta_max": 0.9411764740943909,
+      "eta_lk_exact_functional": 0.47058825804046794,
+      "eta_exact_companion": 0.9411764705864847,
+      "eta_exact_linear": 0.9701425433158875,
+      "conservatism_ratio_companion": 0.9999999962728497,
+      "final_distance": 7.044356607366353e-05,
+      "status": "CONVERGED"
+    },
+    {
+      "h": 3,
+      "L_norm": 2.0615527629852295,
+      "kappa_h": 25.5,
+      "eta_max": 0.13445378839969635,
+      "eta_lk_exact_functional": 0.1328826869536889,
+      "eta_exact_companion": 0.18265080143540482,
+      "eta_exact_linear": 0.21587702631950378,
+      "conservatism_ratio_companion": 1.358465266091508,
+      "final_distance": 0.2992694079875946,
+      "status": "CONVERGED"
+    },
+    {
+      "h": 6,
+      "L_norm": 2.0615527629852295,
+      "kappa_h": 51.0,
+      "eta_max": 0.07239819318056107,
+      "eta_lk_exact_functional": 0.07216728831698528,
+      "eta_exact_companion": 0.09876950070744549,
+      "eta_exact_linear": 0.11693775653839111,
+      "conservatism_ratio_companion": 1.3642536694405396,
+      "final_distance": 20.321470260620117,
+      "status": "OSCILLATING (Marginal)"
+    },
+    {
+      "h": 9,
+      "L_norm": 2.0615527629852295,
+      "kappa_h": 76.5,
+      "eta_max": 0.0495356023311615,
+      "eta_lk_exact_functional": 0.04946334698728681,
+      "eta_exact_companion": 0.06764149948168624,
+      "eta_exact_linear": 0.0801137387752533,
+      "conservatism_ratio_companion": 1.3655128089385282,
+      "final_distance": 75.74592590332031,
+      "status": "DIVERGENT (Oscillatory)"
+    }
+  ],
+  "phase1_sue_operator_delays": [
+    {
+      "h": 0,
+      "L_sue": 2.9958971354284136,
+      "mu_sue": 0.7710208205405875,
+      "kappa_sue": 3.8856241694327966,
+      "eta_lk": 0.1718075742462,
+      "eta_companion": 0.7440145184093867,
+      "conservatism_ratio": 4.330510582398509
+    },
+    {
+      "h": 3,
+      "L_sue": 2.9958971354284136,
+      "mu_sue": 0.7710208205405875,
+      "kappa_sue": 3.8856241694327966,
+      "eta_lk": 0.024543939178028572,
+      "eta_companion": 0.16555880551341856,
+      "conservatism_ratio": 6.745404815117238
+    },
+    {
+      "h": 6,
+      "L_sue": 2.9958971354284136,
+      "mu_sue": 0.7710208205405875,
+      "kappa_sue": 3.8856241694327966,
+      "eta_lk": 0.013215967249707692,
+      "eta_companion": 0.08968104011083183,
+      "conservatism_ratio": 6.785809802367313
+    },
+    {
+      "h": 9,
+      "L_sue": 2.9958971354284136,
+      "mu_sue": 0.7710208205405875,
+      "kappa_sue": 3.8856241694327966,
+      "eta_lk": 0.009042503907694737,
+      "eta_companion": 0.06144023195154668,
+      "conservatism_ratio": 6.79460385958628
+    }
+  ],
+  "phase1_kappa_sweep_h3": [
+    {
+      "kappa": 1.0,
+      "eta_lk_h3": 0.2857142857142857,
+      "eta_companion_h3": 0.4450418679111655,
+      "conservatism_ratio": 1.5576465376890793
+    },
+    {
+      "kappa": 3.0,
+      "eta_lk_h3": 0.031746031746031744,
+      "eta_companion_h3": 0.1483472893041505,
+      "conservatism_ratio": 4.672939613080741
+    },
+    {
+      "kappa": 10.0,
+      "eta_lk_h3": 0.002857142857142857,
+      "eta_companion_h3": 0.04450418679114563,
+      "conservatism_ratio": 15.57646537690097
+    },
+    {
+      "kappa": 100.0,
+      "eta_lk_h3": 2.857142857142857e-05,
+      "eta_companion_h3": 0.0044504186791248035,
+      "conservatism_ratio": 155.76465376936812
+    }
+  ],
+  "phase2_implicit_adjoint": {
+    "fd_gradient_check_rel_err": 0.0002200649178121239,
+    "epoch15_naive_primary": 323.3273620605469,
+    "epoch15_neumann_primary": 53.987037658691406,
+    "epoch15_unroll_primary": 53.74635314941406,
+    "epoch15_implicit_primary": 53.75505828857422,
+    "epoch15_naive_mean": 323.78037109375,
+    "epoch15_naive_std": 6.5030652771606,
+    "epoch15_neumann_mean": 54.01696510314942,
+    "epoch15_neumann_std": 0.11306125353985551,
+    "epoch15_unroll_mean": 53.74817161560058,
+    "epoch15_unroll_std": 0.006746226065854046,
+    "epoch15_implicit_mean": 53.75899658203125,
+    "epoch15_implicit_std": 0.013402670008964062,
+    "high_dim_benchmark": {
+      "dim": 1000,
+      "implicit_rel_err": 1.2959316109117935e-07,
+      "implicit_time_ms": 11.401737999960915,
+      "neumann_rel_err": 0.27828294038772583,
+      "neumann_time_ms": 0.11336500000425076,
+      "unrolled_rel_err": 0.16629497706890106,
+      "unrolled_time_ms": 1.282349999996768
+    }
+  }
+}

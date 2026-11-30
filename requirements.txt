@@ -1,0 +1,26 @@
+# ============================================================================
+# Closed-Loop Mathematical Framework for AI-Driven Transportation Systems
+# Python Environment Requirements (ACM / IEEE Artifact Evaluation Compliant)
+# ============================================================================
+# Tested Environment: Python 3.11 - 3.14 (macOS / Linux, CPU & CUDA)
+# Execute the following command to install all dependencies:
+#     pip install -r requirements.txt
+# ============================================================================
+
+# 1. Core Deep Learning & Automatic Differentiation Engine (JVP / VJP)
+torch>=2.0.0,<3.0.0
+
+# 2. Scientific Computing & Sparse Numerical Linear Algebra (ARPACK IRLM)
+numpy>=1.24.0,<3.0.0
+scipy>=1.10.0,<2.0.0
+
+# 3. Transportation Network Topology Processing (TNTP Format)
+networkx>=3.0,<4.0
+pandas>=2.0.0,<4.0.0
+
+# 4. Academic Visualization & CSV/PDF Data Export
+matplotlib>=3.7.0,<4.0.0
+
+# Note: Configuration files (`configs/*.yaml`) are parsed via `utils/config_loader.py`,
+# which uses `PyYAML` when installed and automatically falls back to a built-in
+# deterministic YAML parser in offline/minimal environments.

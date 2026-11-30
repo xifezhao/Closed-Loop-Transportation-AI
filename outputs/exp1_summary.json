@@ -1,0 +1,132 @@
+{
+  "experiment": "exp1_bifurcation",
+  "num_seeds": 10,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "corridor_tau": 4.0,
+  "corridor_mu_entropy_eq": 0.08,
+  "primary_crossing_epoch": 35,
+  "erm_lambda_min_mean": -0.7074395060539246,
+  "erm_lambda_min_std": 0.0117119784742211,
+  "ours_lambda_min_mean": 0.30205031409859656,
+  "ours_lambda_min_std": 0.14545536720201205,
+  "erm_domain_min_mean": -0.7189779818058014,
+  "ours_domain_min_mean": -0.045991774275898935,
+  "ours_adv_min_mean": -0.0549136646091938,
+  "ours_total_path_min_mean": 0.0250863353908062,
+  "icnn_domain_min_mean": 0.02263985089957714,
+  "spec_only_domain_min_mean": -0.068740613758564,
+  "sob_only_domain_min_mean": -0.0527440145611763,
+  "ours_params": 360,
+  "icnn_params": 358,
+  "ours_train_time_s_mean": 1.4888192872000077,
+  "icnn_train_time_s_mean": 0.34782144449999636,
+  "ours_pstar_mse_mean": 64.45526428222657,
+  "icnn_pstar_mse_mean": 113.19710693359374,
+  "erm_final_diff_mean": 49.58246612548828,
+  "erm_final_diff_std": 0.05382376524456429,
+  "ours_final_diff_mean": 1.3025199890136718,
+  "ours_final_diff_std": 2.919027198645146,
+  "ours_final_diff_median": 0.298614501953125,
+  "ours_final_diff_iqr": 0.531219482421875,
+  "ours_final_diff_worst": 10.027351379394531,
+  "icnn_final_diff_mean": 0.36675682067871096,
+  "icnn_final_diff_std": 0.3070659791289212,
+  "spec_only_final_diff_mean": 0.9588413238525391,
+  "sob_only_final_diff_mean": 0.20257987976074218,
+  "basin_of_attraction": {
+    "num_inits": 10,
+    "erm_converged": 0,
+    "ours_converged": 10,
+    "icnn_converged": 10,
+    "ours_init_median_err": 0.09444999694824219,
+    "ours_init_worst_err": 0.094451904296875
+  },
+  "weyl_certification": {
+    "L_S_analytic": 30.987609439698925,
+    "L_S_empirical": 0.029673248529434204,
+    "mean_cert_radius_emp": 6.24905252456665,
+    "max_cert_radius_emp": 10.354279518127441,
+    "certified_simplex_coverage_emp_pct": 73.2,
+    "certified_simplex_coverage_ana_pct": 0.6,
+    "certified_2d_grid_coverage_pct": 80.84
+  },
+  "tau_sweep": [
+    {
+      "tau": 0.1,
+      "mu_entropy_eq": 0.002,
+      "erm_final_diff": 49.65663146972656,
+      "ours_final_diff": 4.061279296875,
+      "erm_lambda_min": -0.7010815143585205,
+      "ours_lambda_min": 0.22724510729312897
+    },
+    {
+      "tau": 1.0,
+      "mu_entropy_eq": 0.02,
+      "erm_final_diff": 49.656463623046875,
+      "ours_final_diff": 4.424591064453125,
+      "erm_lambda_min": -0.7010815143585205,
+      "ours_lambda_min": 0.22724510729312897
+    },
+    {
+      "tau": 4.0,
+      "mu_entropy_eq": 0.08,
+      "erm_final_diff": 49.62012481689453,
+      "ours_final_diff": 0.09444808959960938,
+      "erm_lambda_min": -0.7010815143585205,
+      "ours_lambda_min": 0.22724510729312897
+    },
+    {
+      "tau": 10.0,
+      "mu_entropy_eq": 0.2,
+      "erm_final_diff": 47.189918518066406,
+      "ours_final_diff": 0.0797271728515625,
+      "erm_lambda_min": -0.7010815143585205,
+      "ours_lambda_min": 0.22724510729312897
+    }
+  ],
+  "asymmetric_link_interference": {
+    "erm_lambda_min": -0.7010815143585205,
+    "ours_lambda_min": 0.1867809295654297,
+    "erm_final_diff": 49.54189595580101,
+    "ours_final_diff": 26.951946258544922
+  },
+  "sioux_falls_validation": {
+    "num_links": 76,
+    "num_od_pairs": 60,
+    "num_paths": 180,
+    "strict_sigma_min": 0.0,
+    "effective_sigma_0": 0.4183871420785862,
+    "mu_entropy_lower_bound": 0.0007692307692307692,
+    "lambda_min_init": -0.7499879598617554,
+    "lambda_min_rectified": 0.5499975085258484,
+    "lambda_min_domain_worst": 0.4035973846912384,
+    "lambda_min_adv_worst": 0.4035974442958832,
+    "closed_loop_erm_drift": 0.08594375103712082,
+    "closed_loop_ours_drift": 0.08545469492673874,
+    "closed_loop_so_drift": 0.08739302307367325,
+    "closed_loop_erm_tstt": 205162.3125,
+    "closed_loop_ours_tstt": 204862.65625,
+    "closed_loop_so_tstt": 192800.34375
+  },
+  "chicago_sketch_closed_loop": {
+    "num_links": 2950,
+    "num_paths": 160,
+    "lambda_min_init": -0.7376038432121277,
+    "lambda_min_rectified": 0.2966460585594177,
+    "erm_drift": 0.21039974689483643,
+    "ours_drift": 0.19936661422252655,
+    "erm_tstt": 222375.59375,
+    "ours_tstt": 223372.359375
+  }
+}
