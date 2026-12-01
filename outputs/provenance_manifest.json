@@ -1,10 +1,10 @@
 {
   "manifest_version": "1.0",
   "provenance": {
-    "timestamp_utc": "2026-12-01T01:23:42.521346+00:00",
+    "timestamp_utc": "2026-12-01T03:08:24.505384+00:00",
     "git": {
-      "commit": "798231403aac956293728f541fb3f35ef22eb33c",
-      "short_commit": "7982314",
+      "commit": "ea83c9b46eb7c0e47068fa9f18a53bbc9d4009fe",
+      "short_commit": "ea83c9b",
       "branch": "main",
       "dirty": false
     },
