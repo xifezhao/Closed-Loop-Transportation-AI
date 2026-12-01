@@ -1,6 +1,6 @@
 # ============================================================================
 # Closed-Loop Mathematical Framework for AI-Driven Transportation Systems
-# Python Environment Requirements (ACM / IEEE Artifact Evaluation Compliant)
+# Python Environment Requirements for Reproducibility
 # ============================================================================
 # Tested Environment: Python 3.11 - 3.14 (macOS / Linux, CPU & CUDA)
 # Execute the following command to install all dependencies:

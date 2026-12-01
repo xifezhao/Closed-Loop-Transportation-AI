@@ -1,0 +1,100 @@
+{
+  "manifest_version": "1.0",
+  "provenance": {
+    "timestamp_utc": "2026-12-01T01:10:05.930976+00:00",
+    "git": {
+      "commit": "fe35f30b4a4cf641bac3f5eb2857f4a633d45b5d",
+      "short_commit": "fe35f30",
+      "branch": "main",
+      "dirty": false
+    },
+    "environment": {
+      "python": "3.14.6",
+      "torch": "not_installed",
+      "numpy": "2.5.5",
+      "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+      "machine": "arm64",
+      "cpu_count": 8,
+      "cuda_available": false,
+      "gpu_name": "none"
+    }
+  },
+  "artifacts": {
+    "anchor_phase_diagram.csv": {
+      "size_bytes": 1194,
+      "sha256": "ac5dcd10810975f4071147551f5e6cc5153534b0f5243c2e888cf4b170c1e813"
+    },
+    "bound_decomposition.csv": {
+      "size_bytes": 188,
+      "sha256": "c149fed1b2bb7ef7f53462085321778582006f59e33449034c231615e92a4244"
+    },
+    "cascaded_master_theorem.csv": {
+      "size_bytes": 294,
+      "sha256": "6c7c426f16efe9368b2e4e6a92152827d323816d5a6c72d094aa2c96ccaf4ed7"
+    },
+    "delay_trajectories.csv": {
+      "size_bytes": 1651,
+      "sha256": "8d3ede81da6496a923d99e662ae3c35badddec492aab3d1efac5cce7a417a0b9"
+    },
+    "eigenvalue_trajectories.csv": {
+      "size_bytes": 995,
+      "sha256": "87f7b06d240f7b86332828a9274f9131b8bea22d46dac54e5630276552b5ebbb"
+    },
+    "exp1_summary.json": {
+      "size_bytes": 4264,
+      "sha256": "0bdf2720075a43858c4cb8afc0dd2c3c2f3757783d388f7bf6e8d9cf8b587c84"
+    },
+    "exp2_summary.json": {
+      "size_bytes": 4500,
+      "sha256": "d98b7c0911b131eb96fd616b0e3b83eb3a8d0c7632e0b4c9d7828ca0bc7e377e"
+    },
+    "exp3_summary.json": {
+      "size_bytes": 13220,
+      "sha256": "bcf0313fad9c330e3b98b6f88925d59793695232b2ab3241680b43907119cd94"
+    },
+    "exp4_summary.json": {
+      "size_bytes": 12696,
+      "sha256": "002ceb767a8419be8478fd9e59120bf6ee8e43a95494bddece072007df310c75"
+    },
+    "exp5_summary.json": {
+      "size_bytes": 4567,
+      "sha256": "e729f4007f0724738096adef4d399d106310f53d231bc786e8cbcd171034752a"
+    },
+    "exp_sioux_falls_e01.json": {
+      "size_bytes": 5200,
+      "sha256": "2ece49922eb8939295fdc8e22dc3126829e068cd76225ea81011748892300576"
+    },
+    "flow_multi_agent.csv": {
+      "size_bytes": 1047,
+      "sha256": "41f3755e67a0de6ac7e337f7a55687aa7d2de884eb0dd4cbbdd1d0397bbd3150"
+    },
+    "implicit_adjoint_loss.csv": {
+      "size_bytes": 606,
+      "sha256": "b6d8606c0592a8fb5844965b58d59f0685dcde5a2d2a3c98f873590369b8689f"
+    },
+    "phase_portrait_erm.csv": {
+      "size_bytes": 513,
+      "sha256": "7df1143b69e5aba58960e9aeb01ec91b65e123f7956d11a22fdca809d607a609"
+    },
+    "phase_portrait_ours.csv": {
+      "size_bytes": 534,
+      "sha256": "f7fa42d4bdf550cacf9d8ec0210814b9ab5d8aafdf4081b46980832b179ebe77"
+    },
+    "scalability_benchmark.csv": {
+      "size_bytes": 425,
+      "sha256": "d85cd917371db9e2f807bb8851ac4135df30039aee091db79f6b10d996fc9ff6"
+    },
+    "spectrum_omd.csv": {
+      "size_bytes": 353,
+      "sha256": "0631e82a64f58859b7657afd80b1f5ed20710d96b323889b8e1201e6c9b97f1b"
+    },
+    "spectrum_pgd.csv": {
+      "size_bytes": 177,
+      "sha256": "8a05c79065dc9bd5f59f81e4f98ac841d4ad3e95c455b205f4356726ba472aa1"
+    },
+    "welfare_envelope.csv": {
+      "size_bytes": 246,
+      "sha256": "b61593c664666bd903aa867dd1a7229f972ba29733e19b34acc86856986de7d2"
+    }
+  }
+}

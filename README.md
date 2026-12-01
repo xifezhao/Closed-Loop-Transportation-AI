@@ -3,12 +3,14 @@
 ![Python Version](https://img.shields.io/badge/python-3.9--3.14-blue.svg)
 ![PyTorch Version](https://img.shields.io/badge/PyTorch-2.0%2B-ee4c2c.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
-![Artifact Evaluation](https://img.shields.io/badge/ACM%2FIEEE_Badges-Available_%7C_Functional_%7C_Reusable_%7C_Reproduced-brightgreen.svg)
 
-> **Official Reference Implementation & Reproducibility Artifact** for the methodological paper:  
+> **Reference Implementation & Reproducibility Artifact** for the manuscript:  
 > *"Closed-Loop Mathematical Foundations for AI-Driven Traffic Pricing: Certified Monotonicity Radii, Delay-Coupled Stability, and Multi-Platform Impossibility Results"*.
 
-This repository provides a complete, matrix-free computational framework for analyzing, auditing, and certifying endogenous AI routing and pricing policies in physical transportation networks. It is engineered to comply with the **ACM and IEEE Four-Badge Artifact Evaluation Standards** (*Artifacts Available*, *Artifacts Evaluated – Functional*, *Artifacts Evaluated – Reusable*, and *Results Reproduced / Replicated*).
+This repository provides a matrix-free computational framework for analyzing, auditing, and certifying endogenous AI routing and pricing policies in physical transportation networks.
+
+> [!NOTE]
+> **Double-Blind Review & Public Archive Notice:** This public repository (`xifezhao/Closed-Loop-Transportation-AI`) serves as the public code archive for post-acceptance release (or for venues permitting public non-anonymized code). During double-blind peer review, this URL is **not** cited or linked in the manuscript; reviewers instead receive an anonymized supplementary archive via the journal's submission portal (e.g., Editorial Manager).
 
 ---
 
@@ -20,14 +22,16 @@ This repository provides a complete, matrix-free computational framework for ana
 
 ---
 
-## 🏅 ACM / IEEE Artifact Evaluation Checklist
+## 📋 Self-Assessed Reproducibility Checklist (Not Externally Evaluated)
 
-| Badge | Compliance Mechanism in This Repository |
+*Disclaimer: The items below are **self-assessed** by the authors for transparency and independent verification; no external Artifact Evaluation (AE) committee has reviewed this repository or awarded formal badges.*
+
+| Dimension | Self-Assessed Implementation in This Repository |
 | :--- | :--- |
-| **Artifacts Available** | Complete source code, complete TNTP benchmark datasets (`SiouxFalls` and `ChicagoSketch`) with provenance documentation ([`data/TNTP_Networks/README.md`](data/TNTP_Networks/README.md)), [`LICENSE`](LICENSE) (MIT), and anonymized [`CITATION.cff`](CITATION.cff). |
-| **Artifacts Evaluated – Functional** | Single-source-of-truth YAML configuration loader ([`utils/config_loader.py`](utils/config_loader.py)), automated unit/integration test suite ([`tests/test_framework.py`](tests/test_framework.py)), and one-command execution (`python3 main.py --exp all --plot`). |
-| **Artifacts Evaluated – Reusable** | Modular architecture (`core/`, `data/`, `modules/`, `experiments/`, `utils/`), PEP 621 [`pyproject.toml`](pyproject.toml), Conda [`environment.yml`](environment.yml), pinned [`requirements-lock.txt`](requirements-lock.txt), and [`Dockerfile`](Dockerfile). |
-| **Results Reproduced** | Strict multi-library deterministic seeding (`set_global_seed`), 10-seed statistical evaluation (`Median [IQR]`, `Mean ± SD`, exact Wilcoxon signed-rank tests), structured JSON/CSV exports in `outputs/`, and data-driven PDF figure generators (`fig1`–`fig5`). |
+| **Code & Data Availability** | Source code under MIT [`LICENSE`](LICENSE); benchmark TNTP topologies (`SiouxFalls`, `ChicagoSketch`) bundled with verbatim upstream academic-use attribution in [`data/TNTP_Networks/README.md`](data/TNTP_Networks/README.md); [`CITATION.cff`](CITATION.cff) software metadata. |
+| **Functional Structure & Tests** | YAML configuration loader ([`utils/config_loader.py`](utils/config_loader.py)), automated unit/mathematical-fidelity test suite ([`tests/test_framework.py`](tests/test_framework.py)), and CLI entry point (`python3 main.py --exp all --plot`). |
+| **Environment & Packaging** | Modular layout (`core/`, `data/`, `modules/`, `experiments/`, `utils/`), [`pyproject.toml`](pyproject.toml), [`environment.yml`](environment.yml), [`requirements-lock.txt`](requirements-lock.txt), and [`Dockerfile`](Dockerfile). |
+| **Result Provenance** | Deterministic multi-seed execution (`set_global_seed`), structured JSON/CSV outputs in `outputs/`, provenance & SHA-256 manifest ([`utils/provenance.py`](utils/provenance.py), `outputs/provenance_manifest.json`), and data-driven plotters (`utils/plot_generators/`). |
 
 ---
 
@@ -87,6 +91,7 @@ python3 main.py --exp all --plot
 
 ### Generated Artifacts
 - **Structured JSON Summaries:** `outputs/exp1_summary.json` .. `outputs/exp5_summary.json`, plus `outputs/exp_sioux_falls_e01.json`
+- **Provenance & Checksums:** `outputs/provenance_manifest.json` (generated by `utils/provenance.py` with git commit, runtime environment, and SHA-256 digests)
 - **TikZ / PGFPlots CSV Tables:** `outputs/*.csv` and `utils/plot_generators/outputs/*.csv`
 - **Publication PDF Figures:** `utils/plot_generators/outputs/fig1_*.pdf` through `fig5_*.pdf`
 

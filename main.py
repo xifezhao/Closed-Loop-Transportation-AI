@@ -10,11 +10,11 @@ This script serves as the unified CLI for reproducing the numerical experiments,
 theoretical validations, multi-seed statistical summaries, and publication
 figures detailed in Section 8 and Appendix B of the manuscript.
 
-Engineering & Artifact Evaluation Standards (ACM / IEEE 4-Badge Compliant):
+Engineering & Reproducibility Practices:
 - Single-Source-of-Truth YAML Configuration (`utils/config_loader.py`)
 - Strict Multi-Seed Reproducibility (`set_global_seed`)
 - Real TNTP Benchmark Topologies (`SiouxFalls` & `ChicagoSketch`)
-- Automated CSV/JSON Artifact Export & Data-Driven Figure Generation
+- Automated CSV/JSON Artifact Export, Provenance Manifest & Figure Generation
 =============================================================================
 """
 
@@ -27,6 +27,7 @@ import logging
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from utils.config_loader import load_config, set_global_seed
+from utils.provenance import write_provenance_manifest
 
 logging.basicConfig(
     level=logging.INFO,
@@ -209,6 +210,8 @@ def main():
     if args.plot:
         generate_academic_plots()
 
+    manifest_path = write_provenance_manifest()
+    logger.info(f"Updated provenance manifest: {manifest_path}")
     logger.info("================ ALL TASKS COMPLETED ================")
 
 

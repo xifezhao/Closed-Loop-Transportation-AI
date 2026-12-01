@@ -1,4 +1,4 @@
-# Pinned dependency snapshot for strict ACM/IEEE reproducibility
+# Pinned dependency snapshot for deterministic reproducibility
 torch==2.6.0
 numpy==2.0.2
 scipy==1.15.2

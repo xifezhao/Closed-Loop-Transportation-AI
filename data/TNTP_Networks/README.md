@@ -25,5 +25,9 @@ The benchmark networks in this directory follow the standardized **Transportatio
    - Header metadata block terminated by `<END OF METADATA>`.
    - `Origin <O>` blocks followed by `Destination : Demand;` entries.
 
-## Licensing
-The TNTP benchmark datasets are distributed for academic and non-commercial research use under the Open Database License (ODbL) / standard academic benchmark sharing terms.
+## Licensing & Terms of Use
+The TNTP benchmark datasets in this directory are redistributed unmodified from the upstream repository [`bstabler/TransportationNetworks`](https://github.com/bstabler/TransportationNetworks), which does **not** declare a separate OSI/ODbL license file. Consistent with the upstream repository's terms of use:
+
+> *"All data is currently donated. Data sets are for academic research purposes only. Users must indicate the source of any dataset they are using in any publication..."*
+
+Accordingly, these datasets are included strictly for **non-commercial academic research and reproducibility**, and any publication using them must cite the upstream Transportation Networks for Research repository and the corresponding original network papers listed above.
